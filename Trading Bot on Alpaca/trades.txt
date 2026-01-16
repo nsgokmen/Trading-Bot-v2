@@ -1,0 +1,823 @@
+2025-07-29 19:02:51.438352 | Bot started
+2025-07-29 19:02:52.010158 | ERROR: 404 Client Error: Not Found for url: https://paper-api.alpaca.markets/v2/v2/clock
+2025-07-29 19:03:18.816872 | Bot started
+2025-07-29 19:03:20.462084 | ERROR: 'symbol'
+2025-07-29 19:04:25.176720 | Bot started
+2025-07-29 19:04:26.167698 | ERROR: 'symbol'
+2025-07-29 19:05:22.879862 | Bot started
+2025-07-29 19:05:23.948451 | ERROR: "None of ['timestamp'] are in the columns"
+2025-07-29 19:06:01.113767 | Bot started
+2025-07-29 19:07:23.016394 | Bot started
+2025-07-29 19:09:29.368015 | Bot started
+2025-07-29 19:09:30.894853 | AMAT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:31.454333 | ANET signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:32.016588 | APO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:32.541936 | AXON signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:33.096162 | AVGO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:33.648253 | BA signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:34.185175 | BKNG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:34.737775 | CCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:35.315614 | CDNS signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:35.883596 | CEG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:36.410550 | CMG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:36.945837 | COIN signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:37.457562 | CRM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:37.976799 | DASH signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:38.531807 | DELL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:39.065611 | ETN signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:39.568649 | GE signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:40.183273 | GOOG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:40.816024 | GOOGL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:41.367243 | GRMN signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:42.022545 | HWM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:42.559103 | IBM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:43.189967 | JPM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:43.756936 | LRCX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:44.284732 | META signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:44.961737 | MPWR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:45.521030 | MSFT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:46.104244 | MSI signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:46.617890 | NFLX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:47.155210 | NOW signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:47.690503 | ORCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:48.219095 | PANW signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:48.760095 | PLTR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:49.320582 | PWR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:49.862495 | RCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:50.402473 | STX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:50.935347 | TPR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:51.469801 | TTWO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:51.999742 | UBER signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:52.512971 | VRSK signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:53.059395 | VST signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:53.587753 | VRTX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:54.199057 | WDAY signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:54.730832 | WDC signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:55.254931 | WELL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:55.794747 | AAPL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:09:56.328457 | CAT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:16.654554 | Bot started
+2025-07-29 19:11:17.977651 | AMAT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:18.491922 | ANET signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:19.060512 | APO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:19.541769 | AXON signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:20.068601 | AVGO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:20.574450 | BA signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:21.120833 | BKNG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:21.628244 | CCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:22.165723 | CDNS signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:22.673122 | CEG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:23.196402 | CMG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:23.721066 | COIN signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:24.235413 | CRM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:24.785974 | DASH signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:25.294806 | DELL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:25.842136 | ETN signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:26.353507 | GE signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:26.854469 | GOOG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:27.395586 | GOOGL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:27.892545 | GRMN signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:28.409353 | HWM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:28.920580 | IBM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:29.431477 | JPM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:29.958825 | LRCX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:30.470889 | META signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:30.984743 | MPWR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:32.220434 | MSFT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:32.769346 | MSI signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:33.299485 | NFLX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:33.872797 | NOW signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:34.396493 | ORCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:34.902308 | PANW signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:35.418088 | PLTR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:35.949490 | PWR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:36.471399 | RCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:36.998016 | STX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:37.518330 | TPR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:38.042488 | TTWO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:38.531934 | UBER signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:39.070063 | VRSK signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:39.573311 | VST signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:40.085543 | VRTX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:40.591502 | WDAY signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:41.105923 | WDC signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:41.621740 | WELL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:42.145885 | AAPL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:11:42.645441 | CAT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:12:51.005273 | Bot started
+2025-07-29 19:12:52.291638 | AMAT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:12:52.853696 | ANET signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:12:53.397340 | APO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:12:53.968797 | AXON signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:12:54.518419 | AVGO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:12:55.840564 | BA signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:12:56.610885 | BKNG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:12:58.220254 | CCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:12:59.622317 | CDNS signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:13:00.666303 | CEG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:13:13.887347 | Bot started
+2025-07-29 19:13:17.330430 | AMAT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:13:17.856691 | ANET signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:13:18.390591 | APO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:13:18.935622 | AXON signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:14:45.218844 | Bot started
+2025-07-29 19:14:46.701555 | AMAT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:14:47.251539 | ANET signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:14:47.787467 | APO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:14:48.320910 | AXON signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:14:48.857868 | AVGO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:14:49.534264 | BA signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:14:50.049313 | BKNG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:14:50.592161 | CCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:14:51.124858 | CDNS signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:14:51.673735 | CEG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:03.829130 | Bot started
+2025-07-29 19:15:05.405281 | AMAT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:05.944535 | ANET signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:06.471686 | APO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:07.018617 | AXON signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:07.583826 | AVGO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:08.152192 | BA signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:08.713551 | BKNG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:09.237273 | CCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:09.797363 | CDNS signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:10.351425 | CEG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:10.905766 | CMG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:11.423598 | COIN signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:11.994013 | CRM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:12.548869 | DASH signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:13.064719 | DELL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:13.605447 | ETN signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:14.127135 | GE signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:14.657528 | GOOG signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:15.230044 | GOOGL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:15.761785 | GRMN signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:16.262687 | HWM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:16.777620 | IBM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:17.353786 | JPM signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:17.846237 | LRCX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:18.356322 | META signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:18.894492 | MPWR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:19.419670 | MSFT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:20.294970 | MSI signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:20.814335 | NFLX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:21.329292 | NOW signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:21.868984 | ORCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:22.433969 | PANW signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:23.003305 | PLTR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:23.524570 | PWR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:24.022252 | RCL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:24.565637 | STX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:25.080767 | TPR signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:25.615034 | TTWO signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:26.153393 | UBER signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:26.662087 | VRSK signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:27.174040 | VST signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:27.706619 | VRTX signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:28.218986 | WDAY signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:28.797949 | WDC signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:29.370166 | WELL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:29.882562 | AAPL signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:15:30.446118 | CAT signals: {'rsi': 'neutral', 'macd': 'neutral', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:17:39.693723 | Bot started
+2025-07-29 19:18:29.970191 | Bot started
+2025-07-29 19:18:31.282885 | AMAT: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:18:31.637950 | AMAT signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:31.863801 | ANET: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:32.235883 | ANET signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:32.434654 | APO: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:32.809614 | APO signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:18:33.016374 | AXON: Yetersiz veri (130 bar), gereken 200
+2025-07-29 19:18:33.377854 | AXON signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:33.579383 | AVGO: Yetersiz veri (149 bar), gereken 200
+2025-07-29 19:18:33.937295 | AVGO signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:34.155722 | BA: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:18:34.546124 | BA signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-07-29 19:18:34.726324 | BKNG: Yetersiz veri (107 bar), gereken 200
+2025-07-29 19:18:35.080609 | BKNG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:35.298775 | CCL: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:18:35.644635 | CCL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:35.847250 | CDNS: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:36.199675 | CDNS signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:36.387634 | CEG: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:18:36.746724 | CEG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:36.962434 | CMG: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:18:37.313920 | CMG signals: {'rsi': 'buy', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:37.531986 | COIN: Yetersiz veri (153 bar), gereken 200
+2025-07-29 19:18:37.909042 | COIN signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:38.126548 | CRM: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:38.477707 | CRM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:38.683386 | DASH: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:39.029512 | DASH signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-07-29 19:18:39.228907 | DELL: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:39.577199 | DELL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:39.799989 | ETN: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:40.150354 | ETN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:40.363929 | GE: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:40.713954 | GE signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:40.944931 | GOOG: Yetersiz veri (144 bar), gereken 200
+2025-07-29 19:18:41.304959 | GOOG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-07-29 19:18:41.519904 | GOOGL: Yetersiz veri (152 bar), gereken 200
+2025-07-29 19:18:42.145220 | GOOGL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-07-29 19:18:42.326259 | GRMN: Yetersiz veri (140 bar), gereken 200
+2025-07-29 19:18:42.679518 | GRMN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:42.888373 | HWM: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:43.234082 | HWM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:43.445850 | IBM: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:18:43.802655 | IBM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:44.018941 | JPM: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:44.359060 | JPM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:44.572313 | LRCX: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:18:44.947031 | LRCX signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:45.147215 | META: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:45.489082 | META signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'buy'}
+2025-07-29 19:18:45.669288 | MPWR: Yetersiz veri (136 bar), gereken 200
+2025-07-29 19:18:46.048109 | MPWR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:46.248313 | MSFT: Yetersiz veri (143 bar), gereken 200
+2025-07-29 19:18:46.600447 | MSFT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:46.800079 | MSI: Yetersiz veri (137 bar), gereken 200
+2025-07-29 19:18:47.149327 | MSI signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:47.362089 | NFLX: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:47.703707 | NFLX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-07-29 19:18:47.880201 | NOW: Yetersiz veri (140 bar), gereken 200
+2025-07-29 19:18:48.226228 | NOW signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:48.434580 | ORCL: Yetersiz veri (143 bar), gereken 200
+2025-07-29 19:18:48.809947 | ORCL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:49.015957 | PANW: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:49.536340 | PANW signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:18:49.743618 | PLTR: Yetersiz veri (156 bar), gereken 200
+2025-07-29 19:18:50.097275 | PLTR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:50.299286 | PWR: Yetersiz veri (140 bar), gereken 200
+2025-07-29 19:18:50.647951 | PWR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:50.857868 | RCL: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:51.241650 | RCL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:51.440256 | STX: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:51.791530 | STX signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:52.003505 | TPR: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:52.349605 | TPR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:52.536113 | TTWO: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:52.899501 | TTWO signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:18:53.100740 | UBER: Yetersiz veri (143 bar), gereken 200
+2025-07-29 19:18:53.495254 | UBER signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:53.691531 | VRSK: Yetersiz veri (138 bar), gereken 200
+2025-07-29 19:18:54.106104 | VRSK signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:54.304319 | VST: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:54.663154 | VST signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:54.851743 | VRTX: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:55.213806 | VRTX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:55.421612 | WDAY: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:55.769246 | WDAY signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:55.994531 | WDC: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:56.342789 | WDC signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:56.547993 | WELL: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:56.897959 | WELL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'buy', 'bollinger': 'neutral'}
+2025-07-29 19:18:57.104914 | AAPL: Yetersiz veri (143 bar), gereken 200
+2025-07-29 19:18:57.444746 | AAPL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:18:57.651359 | CAT: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:18:58.010588 | CAT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:19:53.059421 | Bot started
+2025-07-29 19:19:54.238443 | AMAT: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:19:54.610339 | AMAT signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:19:54.812262 | ANET: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:19:55.162492 | ANET signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:19:55.372207 | APO: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:19:55.734413 | APO signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:19:55.904472 | AXON: Yetersiz veri (130 bar), gereken 200
+2025-07-29 19:19:56.257111 | AXON signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:19:56.447387 | AVGO: Yetersiz veri (149 bar), gereken 200
+2025-07-29 19:19:56.822842 | AVGO signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:19:57.036473 | BA: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:19:57.398414 | BA signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-07-29 19:19:57.580094 | BKNG: Yetersiz veri (107 bar), gereken 200
+2025-07-29 19:19:57.920829 | BKNG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:19:58.124377 | CCL: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:19:58.458625 | CCL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:19:58.676483 | CDNS: Yetersiz veri (141 bar), gereken 200
+2025-07-29 19:19:59.040109 | CDNS signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:19:59.233253 | CEG: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:19:59.594562 | CEG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:19:59.793397 | CMG: Yetersiz veri (142 bar), gereken 200
+2025-07-29 19:20:26.133173 | Bot started
+2025-07-29 19:20:27.764783 | AMAT signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:28.342932 | ANET signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:28.904113 | APO signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:20:29.479268 | AXON signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:30.065381 | AVGO signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:30.672382 | BA signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-07-29 19:20:31.216670 | BKNG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:31.834261 | CCL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:32.434288 | CDNS signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:33.041775 | CEG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:33.611667 | CMG signals: {'rsi': 'buy', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:34.183738 | COIN signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:34.744335 | CRM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:35.311115 | DASH signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-07-29 19:20:36.055205 | DELL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:36.612707 | ETN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:37.192628 | GE signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:37.761083 | GOOG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-07-29 19:20:38.352941 | GOOGL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-07-29 19:20:38.923700 | GRMN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:39.475640 | HWM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:40.048989 | IBM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:40.652315 | JPM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:41.245963 | LRCX signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:41.815239 | META signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'buy'}
+2025-07-29 19:20:42.390705 | MPWR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:43.008202 | MSFT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:43.575255 | MSI signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:44.145379 | NFLX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-07-29 19:20:44.696743 | NOW signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:45.247549 | ORCL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:45.814762 | PANW signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:20:46.400432 | PLTR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:46.955198 | PWR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:47.523951 | RCL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:48.065569 | STX signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:48.647719 | TPR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:49.267052 | TTWO signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:20:49.852140 | UBER signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:50.405576 | VRSK signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:51.016712 | VST signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:51.572653 | VRTX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:20:52.115208 | WDAY signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:21:43.836115 | Bot started
+2025-07-29 19:22:07.538130 | Bot started
+2025-07-29 19:22:47.867033 | Bot started
+2025-07-29 19:22:49.076250 | AMAT: 142 bar geldi (hedef: 200)
+2025-07-29 19:22:49.434789 | AMAT signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:49.652428 | ANET: 141 bar geldi (hedef: 200)
+2025-07-29 19:22:50.021492 | ANET signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:50.222380 | APO: 141 bar geldi (hedef: 200)
+2025-07-29 19:22:50.580639 | APO signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:22:50.800225 | AXON: 130 bar geldi (hedef: 200)
+2025-07-29 19:22:51.163299 | AXON signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:51.399121 | AVGO: 149 bar geldi (hedef: 200)
+2025-07-29 19:22:51.750706 | AVGO signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:51.966546 | BA: 142 bar geldi (hedef: 200)
+2025-07-29 19:22:52.338874 | BA signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-07-29 19:22:52.523533 | BKNG: 107 bar geldi (hedef: 200)
+2025-07-29 19:22:52.891838 | BKNG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:53.104494 | CCL: 142 bar geldi (hedef: 200)
+2025-07-29 19:22:53.456748 | CCL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:53.660908 | CDNS: 141 bar geldi (hedef: 200)
+2025-07-29 19:22:54.016831 | CDNS signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:54.217619 | CEG: 142 bar geldi (hedef: 200)
+2025-07-29 19:22:54.555997 | CEG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:54.794008 | CMG: 142 bar geldi (hedef: 200)
+2025-07-29 19:22:55.170032 | CMG signals: {'rsi': 'buy', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:55.403104 | COIN: 153 bar geldi (hedef: 200)
+2025-07-29 19:22:55.760843 | COIN signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:55.986195 | CRM: 141 bar geldi (hedef: 200)
+2025-07-29 19:22:56.329138 | CRM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:56.555674 | DASH: 141 bar geldi (hedef: 200)
+2025-07-29 19:22:56.916923 | DASH signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-07-29 19:22:57.126147 | DELL: 141 bar geldi (hedef: 200)
+2025-07-29 19:22:57.457803 | DELL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:57.657755 | ETN: 141 bar geldi (hedef: 200)
+2025-07-29 19:22:58.019982 | ETN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:58.244557 | GE: 141 bar geldi (hedef: 200)
+2025-07-29 19:22:58.610722 | GE signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:58.868101 | GOOG: 144 bar geldi (hedef: 200)
+2025-07-29 19:22:59.206947 | GOOG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:22:59.434867 | GOOGL: 152 bar geldi (hedef: 200)
+2025-07-29 19:22:59.788415 | GOOGL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-07-29 19:22:59.995338 | GRMN: 140 bar geldi (hedef: 200)
+2025-07-29 19:23:00.576703 | GRMN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:00.773550 | HWM: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:01.127690 | HWM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:01.334517 | IBM: 142 bar geldi (hedef: 200)
+2025-07-29 19:23:01.732115 | IBM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:01.941655 | JPM: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:02.284113 | JPM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:02.493703 | LRCX: 142 bar geldi (hedef: 200)
+2025-07-29 19:23:02.899329 | LRCX signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:03.123420 | META: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:03.470899 | META signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'buy'}
+2025-07-29 19:23:03.658970 | MPWR: 136 bar geldi (hedef: 200)
+2025-07-29 19:23:04.029876 | MPWR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:04.245111 | MSFT: 143 bar geldi (hedef: 200)
+2025-07-29 19:23:04.598598 | MSFT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:04.787672 | MSI: 137 bar geldi (hedef: 200)
+2025-07-29 19:23:05.137674 | MSI signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:05.328071 | NFLX: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:05.681971 | NFLX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-07-29 19:23:05.889798 | NOW: 140 bar geldi (hedef: 200)
+2025-07-29 19:23:06.252554 | NOW signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:06.457392 | ORCL: 143 bar geldi (hedef: 200)
+2025-07-29 19:23:06.819360 | ORCL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:07.027664 | PANW: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:07.377229 | PANW signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:23:07.611928 | PLTR: 156 bar geldi (hedef: 200)
+2025-07-29 19:23:07.956230 | PLTR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:08.157335 | PWR: 140 bar geldi (hedef: 200)
+2025-07-29 19:23:08.522713 | PWR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:08.761139 | RCL: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:09.127354 | RCL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:09.343610 | STX: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:09.692522 | STX signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:09.889098 | TPR: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:10.252574 | TPR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:10.435883 | TTWO: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:10.803108 | TTWO signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-29 19:23:11.018128 | UBER: 143 bar geldi (hedef: 200)
+2025-07-29 19:23:11.368135 | UBER signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:11.556254 | VRSK: 138 bar geldi (hedef: 200)
+2025-07-29 19:23:11.895286 | VRSK signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:12.124196 | VST: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:12.489534 | VST signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:12.673710 | VRTX: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:13.056980 | VRTX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:13.283960 | WDAY: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:13.648583 | WDAY signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:13.872264 | WDC: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:14.224579 | WDC signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:14.426965 | WELL: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:14.788590 | WELL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'buy', 'bollinger': 'neutral'}
+2025-07-29 19:23:15.015743 | AAPL: 143 bar geldi (hedef: 200)
+2025-07-29 19:23:15.369021 | AAPL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-07-29 19:23:15.569837 | CAT: 141 bar geldi (hedef: 200)
+2025-07-29 19:23:15.952572 | CAT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-07-31 16:39:19.821013 | Bot started
+2025-07-31 16:39:20.283495 | ERROR: Not Found
+2025-08-18 16:59:57.871086 | Bot started
+2025-08-18 16:59:58.960098 | AMAT: 144 bar geldi (hedef: 200)
+2025-08-18 16:59:59.319213 | AMAT signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 16:59:59.497358 | ANET: 141 bar geldi (hedef: 200)
+2025-08-18 16:59:59.803846 | ANET signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-08-18 16:59:59.973849 | APO: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:00.279177 | APO signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:00.436728 | AXON: 133 bar geldi (hedef: 200)
+2025-08-18 17:00:00.740272 | AXON signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 17:00:00.925130 | AVGO: 148 bar geldi (hedef: 200)
+2025-08-18 17:00:01.223397 | AVGO signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-08-18 17:00:01.389499 | BA: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:01.688152 | BA signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:01.839499 | BKNG: 107 bar geldi (hedef: 200)
+2025-08-18 17:00:02.139845 | BKNG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:02.307715 | CCL: 142 bar geldi (hedef: 200)
+2025-08-18 17:00:02.611745 | CCL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:02.770693 | CDNS: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:03.071790 | CDNS signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:03.234163 | CEG: 142 bar geldi (hedef: 200)
+2025-08-18 17:00:03.535990 | CEG signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:03.718927 | CMG: 142 bar geldi (hedef: 200)
+2025-08-18 17:00:04.024365 | CMG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:04.193152 | COIN: 149 bar geldi (hedef: 200)
+2025-08-18 17:00:04.495820 | COIN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-08-18 17:00:04.669952 | CRM: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:05.019352 | CRM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:05.186586 | DASH: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:05.487945 | DASH signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:05.687600 | DELL: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:05.989397 | DELL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:06.162348 | ETN: 142 bar geldi (hedef: 200)
+2025-08-18 17:00:06.467515 | ETN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:06.639691 | GE: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:06.943687 | GE signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:07.118014 | GOOG: 147 bar geldi (hedef: 200)
+2025-08-18 17:00:07.419789 | GOOG signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:07.602745 | GOOGL: 155 bar geldi (hedef: 200)
+2025-08-18 17:00:07.915706 | GOOGL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:08.077178 | GRMN: 137 bar geldi (hedef: 200)
+2025-08-18 17:00:08.384437 | GRMN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:08.551113 | HWM: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:08.851643 | HWM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:09.053076 | IBM: 142 bar geldi (hedef: 200)
+2025-08-18 17:00:09.353847 | IBM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:09.525211 | JPM: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:09.825034 | JPM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-08-18 17:00:10.003274 | LRCX: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:10.300227 | LRCX signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:10.474277 | META: 142 bar geldi (hedef: 200)
+2025-08-18 17:00:10.769661 | META signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-08-18 17:00:10.929628 | MPWR: 137 bar geldi (hedef: 200)
+2025-08-18 17:00:11.236864 | MPWR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:11.430668 | MSFT: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:11.728030 | MSFT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:11.883821 | MSI: 138 bar geldi (hedef: 200)
+2025-08-18 17:00:12.180116 | MSI signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:12.364292 | NFLX: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:12.735125 | NFLX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:12.893650 | NOW: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:13.197941 | NOW signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 17:00:13.394516 | ORCL: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:13.691967 | ORCL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:13.876885 | PANW: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:14.174814 | PANW signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:14.388680 | PLTR: 155 bar geldi (hedef: 200)
+2025-08-18 17:00:14.688067 | PLTR signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:14.848659 | PWR: 140 bar geldi (hedef: 200)
+2025-08-18 17:00:15.150358 | PWR signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:15.321212 | RCL: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:15.622082 | RCL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 17:00:15.787171 | STX: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:16.086688 | STX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:16.256122 | TPR: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:16.554814 | TPR signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:16.770370 | TTWO: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:17.071020 | TTWO signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:17.385758 | UBER: 143 bar geldi (hedef: 200)
+2025-08-18 17:00:17.682963 | UBER signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:17.850466 | VRSK: 139 bar geldi (hedef: 200)
+2025-08-18 17:00:18.148689 | VRSK signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:18.344310 | VST: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:18.638916 | VST signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:18.828266 | VRTX: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:19.117520 | VRTX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:19.306949 | WDAY: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:19.595485 | WDAY signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 17:00:19.778905 | WDC: 142 bar geldi (hedef: 200)
+2025-08-18 17:00:20.067360 | WDC signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:20.239894 | WELL: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:20.526905 | WELL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 17:00:20.713241 | AAPL: 144 bar geldi (hedef: 200)
+2025-08-18 17:00:21.001080 | AAPL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 17:00:21.169369 | CAT: 141 bar geldi (hedef: 200)
+2025-08-18 17:00:21.461559 | CAT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:23.369300 | AMAT: 145 bar geldi (hedef: 200)
+2025-08-18 18:00:23.761870 | AMAT signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:24.130850 | ANET: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:24.450385 | ANET signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:24.683074 | APO: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:25.003009 | APO signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:25.236634 | AXON: 134 bar geldi (hedef: 200)
+2025-08-18 18:00:25.566553 | AXON signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 18:00:25.937596 | AVGO: 149 bar geldi (hedef: 200)
+2025-08-18 18:00:26.258223 | AVGO signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:26.584067 | BA: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:26.906907 | BA signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:27.125015 | BKNG: 108 bar geldi (hedef: 200)
+2025-08-18 18:00:27.445758 | BKNG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:27.650374 | CCL: 143 bar geldi (hedef: 200)
+2025-08-18 18:00:27.970814 | CCL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-08-18 18:00:28.219047 | CDNS: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:28.542382 | CDNS signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 18:00:28.774975 | CEG: 143 bar geldi (hedef: 200)
+2025-08-18 18:00:29.099765 | CEG signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:29.378882 | CMG: 143 bar geldi (hedef: 200)
+2025-08-18 18:00:29.698524 | CMG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:29.976171 | COIN: 150 bar geldi (hedef: 200)
+2025-08-18 18:00:30.298874 | COIN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:30.494000 | CRM: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:30.813818 | CRM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:31.059307 | DASH: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:31.378672 | DASH signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:31.615437 | DELL: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:31.940926 | DELL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:32.128268 | ETN: 143 bar geldi (hedef: 200)
+2025-08-18 18:00:32.450330 | ETN signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:32.637313 | GE: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:32.959270 | GE signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:33.274213 | GOOG: 148 bar geldi (hedef: 200)
+2025-08-18 18:00:33.594978 | GOOG signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:33.878477 | GOOGL: 156 bar geldi (hedef: 200)
+2025-08-18 18:00:34.198264 | GOOGL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:34.390426 | GRMN: 137 bar geldi (hedef: 200)
+2025-08-18 18:00:34.733457 | GRMN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:34.908468 | HWM: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:35.238258 | HWM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:35.431142 | IBM: 143 bar geldi (hedef: 200)
+2025-08-18 18:00:35.753870 | IBM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:35.938241 | JPM: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:36.258290 | JPM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:36.461844 | LRCX: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:36.782283 | LRCX signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:36.988422 | META: 143 bar geldi (hedef: 200)
+2025-08-18 18:00:37.311221 | META signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'buy'}
+2025-08-18 18:00:37.483897 | MPWR: 138 bar geldi (hedef: 200)
+2025-08-18 18:00:37.818582 | MPWR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:38.023017 | MSFT: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:38.338635 | MSFT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'buy'}
+2025-08-18 18:00:38.519939 | MSI: 139 bar geldi (hedef: 200)
+2025-08-18 18:00:38.842775 | MSI signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:39.017345 | NFLX: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:39.374563 | NFLX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:39.550083 | NOW: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:39.873653 | NOW signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 18:00:40.079568 | ORCL: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:40.398418 | ORCL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:40.603052 | PANW: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:40.926082 | PANW signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:41.130625 | PLTR: 156 bar geldi (hedef: 200)
+2025-08-18 18:00:41.450509 | PLTR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:41.628377 | PWR: 141 bar geldi (hedef: 200)
+2025-08-18 18:00:41.954358 | PWR signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:42.137247 | RCL: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:42.473847 | RCL signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 18:00:42.658313 | STX: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:43.014179 | STX signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 18:00:43.195516 | TPR: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:43.514361 | TPR signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:43.688393 | TTWO: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:44.010102 | TTWO signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:44.204837 | UBER: 144 bar geldi (hedef: 200)
+2025-08-18 18:00:44.518733 | UBER signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:44.695092 | VRSK: 140 bar geldi (hedef: 200)
+2025-08-18 18:00:45.082183 | VRSK signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:45.266307 | VST: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:45.588617 | VST signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:45.763553 | VRTX: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:46.098162 | VRTX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:46.281281 | WDAY: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:46.600323 | WDAY signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 18:00:46.798628 | WDC: 143 bar geldi (hedef: 200)
+2025-08-18 18:00:47.422225 | WDC signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:47.602570 | WELL: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:47.934532 | WELL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 18:00:48.131533 | AAPL: 145 bar geldi (hedef: 200)
+2025-08-18 18:00:48.450686 | AAPL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-08-18 18:00:48.636300 | CAT: 142 bar geldi (hedef: 200)
+2025-08-18 18:00:48.956889 | CAT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:31.461328 | AMAT: 147 bar geldi (hedef: 200)
+2025-08-18 19:33:31.884874 | AMAT signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:32.106955 | ANET: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:32.513741 | ANET signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:32.719485 | APO: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:33.075988 | APO signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:33.244445 | AXON: 136 bar geldi (hedef: 200)
+2025-08-18 19:33:33.549519 | AXON signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 19:33:33.743609 | AVGO: 151 bar geldi (hedef: 200)
+2025-08-18 19:33:34.042411 | AVGO signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:34.218929 | BA: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:34.519248 | BA signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:34.676795 | BKNG: 109 bar geldi (hedef: 200)
+2025-08-18 19:33:34.974691 | BKNG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:35.154657 | CCL: 145 bar geldi (hedef: 200)
+2025-08-18 19:33:35.465544 | CCL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:35.634132 | CDNS: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:35.937435 | CDNS signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'buy', 'bollinger': 'neutral'}
+2025-08-18 19:33:36.110359 | CEG: 145 bar geldi (hedef: 200)
+2025-08-18 19:33:36.413756 | CEG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:36.597723 | CMG: 145 bar geldi (hedef: 200)
+2025-08-18 19:33:36.897799 | CMG signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:37.086228 | COIN: 152 bar geldi (hedef: 200)
+2025-08-18 19:33:37.381443 | COIN signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:37.565639 | CRM: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:37.873731 | CRM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:38.049734 | DASH: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:38.353522 | DASH signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:38.532022 | DELL: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:38.894358 | DELL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:39.070207 | ETN: 145 bar geldi (hedef: 200)
+2025-08-18 19:33:39.369414 | ETN signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:39.549689 | GE: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:39.853863 | GE signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:40.044442 | GOOG: 150 bar geldi (hedef: 200)
+2025-08-18 19:33:40.346166 | GOOG signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:40.524596 | GOOGL: 158 bar geldi (hedef: 200)
+2025-08-18 19:33:40.821138 | GOOGL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:40.982845 | GRMN: 139 bar geldi (hedef: 200)
+2025-08-18 19:33:41.286186 | GRMN signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'sell', 'bollinger': 'neutral'}
+2025-08-18 19:33:41.469399 | HWM: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:41.770988 | HWM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:41.953759 | IBM: 145 bar geldi (hedef: 200)
+2025-08-18 19:33:42.258364 | IBM signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:42.431663 | JPM: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:42.777591 | JPM signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:42.960916 | LRCX: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:43.258213 | LRCX signals: {'rsi': 'buy', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:43.434882 | META: 145 bar geldi (hedef: 200)
+2025-08-18 19:33:43.734004 | META signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:43.898550 | MPWR: 140 bar geldi (hedef: 200)
+2025-08-18 19:33:44.201780 | MPWR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:44.389467 | MSFT: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:44.737659 | MSFT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:44.899914 | MSI: 141 bar geldi (hedef: 200)
+2025-08-18 19:33:45.202069 | MSI signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:45.375378 | NFLX: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:45.678158 | NFLX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:45.843654 | NOW: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:46.144967 | NOW signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:46.327952 | ORCL: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:46.634148 | ORCL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:46.813990 | PANW: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:47.118014 | PANW signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:47.307383 | PLTR: 158 bar geldi (hedef: 200)
+2025-08-18 19:33:47.610495 | PLTR signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:47.779532 | PWR: 143 bar geldi (hedef: 200)
+2025-08-18 19:33:48.077720 | PWR signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:48.612187 | RCL: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:48.910018 | RCL signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'sell'}
+2025-08-18 19:33:49.092148 | STX: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:49.394571 | STX signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'buy', 'bollinger': 'neutral'}
+2025-08-18 19:33:49.569002 | TPR: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:49.870012 | TPR signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:50.034691 | TTWO: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:50.338584 | TTWO signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:50.520330 | UBER: 146 bar geldi (hedef: 200)
+2025-08-18 19:33:50.818934 | UBER signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:50.987205 | VRSK: 142 bar geldi (hedef: 200)
+2025-08-18 19:33:51.286445 | VRSK signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:51.462684 | VST: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:51.765819 | VST signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:51.932577 | VRTX: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:52.234124 | VRTX signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:52.406105 | WDAY: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:52.769748 | WDAY signals: {'rsi': 'sell', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:52.949152 | WDC: 145 bar geldi (hedef: 200)
+2025-08-18 19:33:53.250897 | WDC signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:53.419746 | WELL: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:53.723020 | WELL signals: {'rsi': 'neutral', 'macd': 'buy', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:53.906374 | AAPL: 147 bar geldi (hedef: 200)
+2025-08-18 19:33:54.210503 | AAPL signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-18 19:33:54.380498 | CAT: 144 bar geldi (hedef: 200)
+2025-08-18 19:33:54.680348 | CAT signals: {'rsi': 'neutral', 'macd': 'sell', 'ma_crossover': 'neutral', 'bollinger': 'neutral'}
+2025-08-31 20:23:13.163159 | Bot started (Top-10 recency rotation)
+2025-08-31 20:31:03.145866 | Bot started (Top-10 recency rotation)
+2025-08-31 20:31:37.185267 | Bot started (Top-10 recency rotation)
+2025-09-12 17:43:32.111651 | Bot started (Top-10 recency rotation)
+2025-09-12 17:43:39.548801 | AMAT | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:39.753779 | ANET | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:39.963944 | APO | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:40.143722 | AXON | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:40.348012 | AVGO | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:40.547740 | BA | score=3 | RSI=buy | MACD=sell | MAcross=neutral | Bollinger=buy
+2025-09-12 17:43:40.717457 | BKNG | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:40.954736 | CCL | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:41.147289 | CDNS | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:41.329049 | CEG | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:41.524160 | CMG | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:41.729026 | COIN | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:41.923703 | CRM | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:42.135940 | DASH | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:42.347162 | DELL | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:42.533788 | ETN | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:42.723826 | GE | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:43.160357 | GOOG | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:43.378318 | GOOGL | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:43.553142 | GRMN | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:43.737578 | HWM | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:43.927440 | IBM | score=2 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=buy
+2025-09-12 17:43:44.098584 | JPM | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:44.315889 | LRCX | score=0 | RSI=sell | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:44.510618 | META | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:44.686383 | MPWR | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:44.893787 | MSFT | score=-2 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=sell
+2025-09-12 17:43:45.074472 | MSI | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:45.270806 | NFLX | score=0 | RSI=buy | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:45.450218 | NOW | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:45.918546 | ORCL | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:46.173985 | PANW | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:46.413998 | PLTR | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:46.625870 | PWR | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:46.849856 | RCL | score=3 | RSI=neutral | MACD=buy | MAcross=buy | Bollinger=neutral
+2025-09-12 17:43:47.073947 | STX | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:47.298518 | TPR | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:47.546699 | TTWO | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:47.777268 | UBER | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:47.976954 | VRSK | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:48.192196 | VST | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:48.404028 | VRTX | score=3 | RSI=neutral | MACD=buy | MAcross=buy | Bollinger=neutral
+2025-09-12 17:43:48.625386 | WDAY | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:48.855695 | WDC | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:49.075329 | WELL | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:49.322312 | AAPL | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 17:43:49.740783 | CAT | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:57.440873 | AMAT | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:57.631796 | ANET | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:57.821176 | APO | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:57.984594 | AXON | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:58.170639 | AVGO | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:58.357234 | BA | score=0 | RSI=buy | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:58.519900 | BKNG | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:58.711868 | CCL | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:58.878603 | CDNS | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:59.049102 | CEG | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:59.249273 | CMG | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:59.431135 | COIN | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:59.620669 | CRM | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:43:59.812868 | DASH | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:00.001331 | DELL | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:00.175258 | ETN | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:00.370730 | GE | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:00.611595 | GOOG | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:00.841966 | GOOGL | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:01.019522 | GRMN | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:01.212269 | HWM | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:01.403981 | IBM | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:01.604148 | JPM | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:01.868146 | LRCX | score=0 | RSI=sell | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:02.047434 | META | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:02.210131 | MPWR | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:02.436862 | MSFT | score=-3 | RSI=sell | MACD=buy | MAcross=neutral | Bollinger=sell
+2025-09-12 18:44:02.608918 | MSI | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:02.812443 | NFLX | score=0 | RSI=buy | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:02.994273 | NOW | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:03.228565 | ORCL | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:03.492445 | PANW | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:03.694595 | PLTR | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:03.856050 | PWR | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:04.030431 | RCL | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:04.205595 | STX | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:04.383541 | TPR | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:04.551256 | TTWO | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:04.743914 | UBER | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:04.911719 | VRSK | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:05.101766 | VST | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:05.266188 | VRTX | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:05.443887 | WDAY | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:05.637665 | WDC | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:05.814007 | WELL | score=-1 | RSI=neutral | MACD=sell | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:06.001951 | AAPL | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral
+2025-09-12 18:44:06.180562 | CAT | score=1 | RSI=neutral | MACD=buy | MAcross=neutral | Bollinger=neutral

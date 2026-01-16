@@ -1,0 +1,102 @@
+PARAMETERS: a=1, b=1, c=2, d=3, x=6, y=6
+==================================================
+AAPL
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+MSFT
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+AMZN
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+GOOGL
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+TSLA
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+META
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+GOOG
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+JPM
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+UNH
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+LLY
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+V
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+MA
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+HD
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+NVDA
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+XOM
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+JNJ
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+MCD
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+CVX
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+KO
+--------------------
+No transactions made.
+Final Value: $10000.0
+
+BAC
+--------------------
+No transactions made.
+Final Value: $10000.0
+

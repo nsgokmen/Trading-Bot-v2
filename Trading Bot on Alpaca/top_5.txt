@@ -1,0 +1,3 @@
+🏆 TOP 5 COMBINATIONS BY TOTAL PORTFOLIO VALUE
+==================================================
+1. TOTAL PORTFOLIO: $352744.03 | Weights: RSI=1, MACD=1, CROSS=2, BOLL=3 | BUY≥4, SELL≤6
